@@ -1,0 +1,14 @@
+---
+- hosts: local
+
+  tasks:
+
+    - file:
+        path: /home/stuti/deploy
+        state: directory
+
+    - copy:
+        src: /home/stuti/Desktop/hello-world/target/hello-world-1.0-SNAPSHOT.jar
+        dest: /home/stuti/deploy
+
+    - command: java -jar /home/stuti/deploy/hello-world-1.0-SNAPSHOT.jar

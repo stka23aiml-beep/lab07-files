@@ -1,0 +1,10 @@
+---
+- name: Message Playbook
+  hosts: local
+  gather_facts: no
+  
+  tasks:
+    - name: print Hello message
+      debug:
+       msg: "Hello from Ansible"
+      
